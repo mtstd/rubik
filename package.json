@@ -5,15 +5,15 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tiennm99/rubik.git"
+    "url": "git+https://github.com/tiennm99dev/rubik.git"
   },
   "author": "tiennm99",
   "license": "Apache-2.0",
   "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
   "bugs": {
-    "url": "https://github.com/tiennm99/rubik/issues"
+    "url": "https://github.com/tiennm99dev/rubik/issues"
   },
-  "homepage": "https://tiennm99.github.io/rubik/",
+  "homepage": "https://tiennm99dev.github.io/rubik/",
   "scripts": {
     "dev": "vite --config vite/config.dev.mjs",
     "dev:codeserver": "vite --config vite/config.codeserver.mjs",
