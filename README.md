@@ -2,7 +2,7 @@
 
 Interactive 3D Rubik's cube in the browser. Three.js rendering, drag-to-rotate face gestures, keyboard notation, scramble + timer + undo.
 
-Live: <https://tiennm99dev.github.io/rubik/>
+Live: <https://mtstd.github.io/rubik/>
 
 ## Stack
 
