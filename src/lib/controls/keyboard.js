@@ -9,6 +9,8 @@ export function setupKeyboard({ onMove, onScramble, onReset, onUndo }) {
         const target = event.target;
         if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) return;
         if (event.metaKey || event.ctrlKey || event.altKey) return;
+        // Space opens the focused aboutme bubble and Esc closes it.
+        if (target?.localName === 'aboutme-widget' && (event.key === ' ' || event.key === 'Escape')) return;
 
         if (event.key === ' ') {
             event.preventDefault();
